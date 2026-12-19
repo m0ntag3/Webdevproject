@@ -1,0 +1,735 @@
+body {
+  background-color:white ;
+  margin:0px;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+.top-line { height: 7px; background:rgb(7, 78, 7);
+}
+
+.site-header {
+  border-bottom: 1px solid black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgb(85, 82, 82);
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+
+.site-header .logo { width: 155px; height:auto; display: block; }
+
+.site-header nav a {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 3px;
+  color:rgb(85, 82, 82);
+  text-decoration: none;
+  border-radius: 10px;
+}
+.site-header nav a:hover,
+.site-header nav a.active { background-color: rgb(3, 61, 3); color: white; }
+
+.site-footer {
+  padding: 5px 0;
+  background-color:rgb(1, 57, 1);
+  color:rgb(219, 224, 219) ;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+.site-footer p { margin: 3px 0; }
+
+
+/*  home page  */
+.page-home .hero 
+{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.page-home .hero-text {
+  flex: 4;
+}
+
+.page-home .hero h1 {
+  margin: 15px;
+  color: rgb(50, 129, 104);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 44px;
+  line-height: 1.15;
+}
+
+.page-home .intro-text {
+  max-width: 500px;
+  color: rgb(96, 130, 96);
+  font-size: 17px;
+}
+
+
+
+.page-home .hero-image img {
+  width:100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex:1;
+}
+
+.page-home .button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 11px 20px;
+  background: rgb(159, 116, 70);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.page-home .button:hover {
+  background: rgb(167, 86, 42);
+}
+
+.page-home .welcome {
+  padding-top: 20px;
+  padding-bottom: 55px;
+}
+
+.page-home .welcome h2,
+.page-home .apply-banner h2 {
+  margin: 0 0 22px;
+  color: rgb(48, 107, 93);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 30px;
+}
+
+.page-home .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.page-home .card {
+  padding: 22px;
+  background: white;
+  border: 1px solid whitesmoke;
+  border-radius: 8px;
+}
+
+.page-home .card h3 {
+  margin: 0 0 8px;
+  color: rgb(61, 111, 90);
+  font-size: 20px;
+}
+
+.page-home .card p {
+  color: rgb(106, 118, 93);
+}
+
+.page-home .card a {
+  color: tomato;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.page-home .card a:hover {
+  text-decoration: underline;
+}
+
+.page-home .apply-banner {
+  background: rgb(57, 93, 85);
+  color: white;
+  padding: 35px 0;
+}
+
+.page-home .banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.page-home .apply-banner h2 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.page-home .apply-banner p {
+  margin: 0;
+  color: whitesmoke;
+}
+
+.page-home .button-light {
+  background: white;
+  color: rgb(62, 100, 90);
+  white-space: nowrap;
+}
+
+.page-home .button-light:hover {
+  background: whitesmoke;
+}
+
+@media (max-width: 700px) {
+.page-home .hero {
+  flex-direction: column;
+  align-items: stretch;
+  padding-top: 35px;
+}
+.page-home .hero h1 {
+  font-size: 36px;
+}
+.page-home .cards {
+  grid-template-columns: 1fr;
+}
+.page-home .banner-content {
+  flex-direction: column;
+  align-items: flex-start;
+}
+}
+
+/* ----- adopt page ----- */
+.default
+{
+  margin-top: 0px;
+  padding-top: 0px;
+}
+
+.page-adopt .timeline {
+  font-size: 60px;
+  text-transform: uppercase;
+  color: brown;
+
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.page-adopt .status {
+  color: rgb(74, 33, 33);
+  font-family:'Times New Roman', Times, serif;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.page-adopt main {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.page-adopt .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.page-adopt .card {
+  background-color: rgb(214, 212, 247);
+  border: 1px solid rgba(165, 42, 42, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-adopt .card:hover {
+  transform: translateY(-5px);
+  background-color: rgb(242, 240, 207);
+  box-shadow: 0 10px 20px rgba(74, 33, 33, 0.14);
+}
+
+.page-adopt .card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  display: block;
+  border-bottom: 2px solid rgba(165, 42, 42, 0.15);
+}
+
+.page-adopt .cardlooks {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.page-adopt .line {
+  height: 2px;
+  background: brown;
+}
+
+.page-adopt .anidata {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 24px;
+  color: rgb(74, 33, 33);
+}
+
+.page-adopt .age {
+  margin: 4px 0;
+  text-align: right;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 13px;
+  color: rgb(45, 40, 40);
+}
+
+.page-adopt .gender {
+  color: rgb(115, 95, 95);
+}
+
+.page-adopt .fee {
+  border-radius: 5px;
+  background-color: rgb(62, 37, 53);
+  margin-top: 16px;
+  margin-left: 100px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  width:fit-content;
+  border-top: 1px solid rgba(165, 42, 42, 0.15);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: rgb(231, 207, 207);
+}
+
+.page-adopt .fee:hover {
+  background-color: rgb(231, 207, 207);
+  color: rgb(62, 37, 53);
+}
+
+/*  missing page  */
+.default
+{
+  margin-top: 0px;
+  padding-top: 0px;
+}
+.page-missing {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: green;
+}
+
+.page-missing img {
+  max-width: 100%;
+  display: block;
+}
+
+.page-missing div.giddy {
+  max-width: 1000px;
+  margin:auto;
+  padding:  20px;
+}
+
+.page-missing .intro {
+  border-bottom: 1px solid whitesmoke;
+  padding: 50px 0;
+}
+
+.page-missing .kicker {
+  font-size: 20px;
+  color: green;
+  font-weight: bold;
+}
+
+.page-missing .intro h1 {
+  font-size: 42px;
+  color: grey;
+  margin-bottom: 12px;
+}
+
+.page-missing .lead {
+  max-width: 520px;
+  font-size: 18px;
+  color: grey;
+}
+
+.page-missing .button {
+  display: inline-block;
+  padding: 10px 22px;
+  background: blueviolet;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.page-missing .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+
+.page-missing h2 {
+  font-size: 28px;
+}
+
+.page-missing #LostandFound
+{
+  margin-left: 100px;
+}
+
+.page-missing .notices {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.page-missing .notice {
+  background: white;
+  border: 1px solid whitesmoke;
+  border-radius: 8px;
+}
+
+.page-missing .notice img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.page-missing .notice div {
+  padding: 15px;
+}
+
+.page-missing .notice h3 {
+  font-size: 20px;
+}
+
+.page-missing .notice p {
+  margin: 2px;
+}
+
+.page-missing .tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.page-missing .lost {
+  background: red;
+}
+
+.page-missing .found {
+  background: blue;
+}
+
+.page-missing .smallmuted {
+  font-size: 14px;
+  color: grey;
+}
+
+/* ----- centres page ----- */
+.page-centres {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: rgb(42, 42, 42);
+}
+
+.page-centres h2,
+.page-centres h3 {
+  margin: 0;
+}
+
+.page-centres .wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.page-centres .block {
+  padding: 40px 0;
+}
+
+.page-centres .kicker {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: bold;
+  color: darkgreen;
+}
+
+.page-centres h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.page-centres .desks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.page-centres .desks li {
+  background: white;
+  border: 1px solid white;
+  border-top: 4px solid darkgreen;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.page-centres .desks h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.page-centres .desks p {
+  margin: 0 0 10px;
+}
+
+.page-centres .desks li p:nth-of-type(2) {
+  display: inline-block;
+  padding: 2px 10px;
+  background: whitesmoke;
+  color: rgb(19, 43, 19);
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.page-centres .desks a {
+  display: block;
+  color: rgb(58, 79, 76);
+  font-weight: bold;
+}
+
+.page-centres .small {
+  font-size: 14px;
+}
+
+.page-centres .muted {
+  color: rgb(63, 63, 63);
+}
+
+@media (max-width: 600px) {
+.page-centres .desks {
+  grid-template-columns: 1fr;
+}
+}
+
+/*  apply page  */
+.page-apply main,
+.page-apply main * {
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+
+.page-apply {
+  color: black;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.page-apply .intro {
+  max-width: 700px;
+  padding: 55px 0 35px;
+}
+
+.page-apply .small-title {
+  color: tomato;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.page-apply h1,
+.page-apply h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+.page-apply h1 {
+  margin: 10px 0;
+  font-size: 42px;
+}
+
+.page-apply .intro p {
+  color: burlywood;
+}
+
+.page-apply .form-section {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  padding: 30px;
+  background-color: whitesmoke;
+  border: 1px solid whitesmoke;
+}
+
+.page-apply .form-heading {
+  margin-bottom: 25px;
+}
+
+.page-apply .form-heading h2 {
+  margin: 5px 0;
+  font-size: 30px;
+}
+
+.page-apply .form-heading p {
+  color: rgb(67, 62, 50);
+}
+
+.page-apply .form-row {
+  display:flex;
+  gap: 10px;
+}
+
+.page-apply .form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.page-apply label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  color: black;
+}
+
+.page-apply input,
+.page-apply select,
+.page-apply textarea {
+  width: 100%;
+  padding: 12px;
+  color: black;
+  border: 1px solid whitesmoke;
+  background-color: white;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.page-apply textarea {
+  resize: vertical;
+}
+
+.page-apply input:focus,
+.page-apply select:focus,
+.page-apply textarea:focus {
+  outline: 2px solid tomato;
+}
+
+.page-apply button {
+  padding: 13px 25px;
+  border: none;
+  background-color: tomato;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.page-apply button:hover {
+  background-color: brown;
+}
+
+.page-apply .note {
+  max-width: 750px;
+  margin: 0 auto 50px;
+  color: brown;
+  font-size: 14px;
+}
+
+.page-apply main.container {
+  width: 90%;
+  max-width: 1100px;
+  padding: 0;
+}
+
+/* missing page: "Post a notice" form */
+.page-missing .post-notice {
+  padding: 20px;
+}
+
+.page-missing .post-card {
+  max-width: 750px;
+  margin: 20px auto 30px;
+  padding: 30px;
+  background: white;
+  border: 1px solid whitesmoke;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.page-missing .post-card h2 {
+  margin: 5px 0;
+}
+
+.page-missing .post-row {
+  display: flex;
+  gap: 10px;
+}
+
+.page-missing .post-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.page-missing .post-group label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.page-missing .post-group input,
+.page-missing .post-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid lightgrey;
+  border-radius: 5px;
+  background: white;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.page-missing .post-group input:focus,
+.page-missing .post-group select:focus {
+  outline: 2px solid blueviolet;
+}
+
+.page-missing .post-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  background: blueviolet;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.page-missing .post-thanks {
+  margin: 20px 0 0;
+  padding: 15px;
+  border-radius: 6px;
+  background: whitesmoke;
+  color: green;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .page-missing .post-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

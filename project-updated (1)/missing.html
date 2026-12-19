@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hearth &amp; Hound · Missing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-missing"style="background-image:url('images/image 16.jpeg'); background-repeat:no-repeat; background-size:cover; background-position:center; background-size: 100% 295vh;">
+  <div class="top-line"></div>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="home.html" class="logo-link">
+        <img src="images/Hearth & Hound Rescue Logo.png" alt="Hearth & Hound Rescue logo" class="logo">
+      </a>
+      <nav class="default">
+        <a href="home.html">Home</a>
+        <a href="adopt.html">Adopt</a>
+        <a class="active" href="missing.html" aria-current="page">Missing</a>
+        <a href="centres.html">Centres</a>
+        <a href="apply.html">Apply</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <div class="giddy">
+        <p class="kicker">NoticeBoard</p>
+        <h1 style="color: black;">Lost and found</h1>
+        <p class="lead" style="color: black;">Recent notices from around town. Lost a pet or found one? Post a notice and our rescue desks will help get them home.</p>
+        <a class="button" href="#post">Post a notice</a>
+      </div>
+    </section>
+
+    <section id="LostandFound">
+      <div class="row">
+        <h2>Latest notices</h2>
+        <p class="smallmuted">4 notices</p>
+      </div>
+
+      <div class="notices">
+
+        <article class="notice">
+          <img src="images/image 15.jpeg" alt="sean, a brown tabby cat">
+          <div>
+            <p class="tag lost">Lost</p>
+            <h3>Obaraa</h3>
+            <p class="smallmuted">Golden retriever</p>
+            <p class="small">Gikomba Market, behind the fish market</p>
+          </div>
+        </article>
+
+        <article class="notice">
+          <img src="images/photo 8.jpeg" alt="A hamster">
+          <div>
+            <p class="tag found">Found</p>
+            <h3>Bobo</h3>
+            <p class="smallmuted">Black puppy</p>
+            <p class="small">Rongai, near the park gate</p>
+          </div>
+        </article>
+
+        <article class="notice">
+          <img src="images/photo 9.jpeg" alt="A pet that has been found">
+          <div>
+            <p class="tag found">Found</p>
+            <h3>Furaha</h3>
+            <p class="smallmuted">Pet · Friendly, no collar</p>
+            <p class="small">Station road, by the bus stop</p>
+          </div>
+        </article>
+
+        <article class="notice">
+          <img src="images/Photo4.jpg" alt="A Bernese mountain puppy">
+          <div>
+            <p class="tag lost">lost</p>
+            <h3>No name on the tag</h3>
+            <p class="smallmuted">Black, white and brown patched cat that is homeless at this point</p>
+            <p class="small">Last seen, near yellow pages</p>
+          </div>
+        </article>
+        
+        <article class="notice">
+          <img src="images/Photo5.jpg" alt="black puppy with white paws">
+          <div>
+            <p class="tag lost">lost</p>
+            <h3>Claude</h3>
+            <p class="smallmuted">Brown and friendly hound</p>
+            <p class="small">Last seen, near Bogani</p>
+          </div>
+        </article>
+
+
+      </div>
+    </section>
+
+    <section class="post-notice" id="post">
+      <div class="post-card">
+        <p class="kicker">Post a notice</p>
+        <h2>Lost or found a pet?</h2>
+        <p class="smallmuted">Fill in the details below and our rescue desks will help get them home.</p>
+
+        <form id="notice-form" action="#" method="post">
+          <div class="post-row">
+            <div class="post-group">
+              <label>Is the pet lost or found?</label>
+              <select name="type" required>
+                <option value="">Choose one</option>
+                <option value="lost">Lost</option>
+                <option value="found">Found</option>
+              </select>
+            </div>
+            <div class="post-group">
+              <label>Pet name (if known)</label>
+              <input  name="name" type="text" placeholder="Enter the pet's name">
+            </div>
+          </div>
+
+          <div class="post-group">
+            <label>Animal and description</label>
+            <input name="description" type="text" placeholder="e.g. Cat, brown tabby, white chest" required>
+          </div>
+
+          <div class="post-group">
+            <label>Where was it last seen / found?</label>
+            <input name="place" type="text" placeholder="Enter the place" required>
+          </div>
+
+          <div class="post-group">
+            <label>Your phone or email</label>
+            <input name="contact" type="text" placeholder="How can we reach you?" required>
+          </div>
+
+          <button type="submit" class="post-button">Post notice</button>
+        </form>
+
+        <p class="post-thanks" id="post-thanks" hidden>Thank you! Your notice has been received. A rescue desk will be in touch soon.</p>
+      </div>
+    </section>
+
+    <script>
+      document.getElementById('notice-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        this.hidden = true;
+        document.getElementById('post-thanks').hidden = false;
+      });
+    </script>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Hearth &amp; Hound Rescue. Helping pets find their missing halves</p>
+    </div>
+  </footer>
+</body>
+</html>
